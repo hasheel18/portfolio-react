@@ -55,4 +55,11 @@ export const blogs = [
     title: "From Understanding to Building My First AI Agent",
     desc: "AI is not anymore confined to just responding to queries. Using AI agents, AI models can plan activities, utilize tools, perceive outcomes, and perform multi-steps."
   },
+  {
+    href: "https://medium.com/@dhanushahasheel/understanding-rag-how-ai-can-generate-answers-using-external-knowledge-3b24955fa37a",
+    thumb: "/images/blog-09.webp",
+    tags: ["RAG", "GenerativeAI", "AI Engineering"],
+    title: "Understanding RAG: How AI Can Generate Answers Using External Knowledge",
+    desc: "What makes RAG the most exciting in my opinion is its capacity to combine strong language models with outside knowledge base",
+  },
 ];
